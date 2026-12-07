@@ -5,6 +5,7 @@ import { GlobalStyle } from './styles/global';
 import { MainLayout } from './layouts/MainLayout';
 import { Home } from './pages/Home';
 import { Products } from './pages/Products';
+import { Customizer } from './pages/Customizer';
 import { useEffect } from 'react';
 import { useTheme } from './contexts/ThemeContext';
 
@@ -36,6 +37,11 @@ function AppContent() {
         <Route path="/produtos" element={
           <MainLayout>
             <Products />
+          </MainLayout>
+        } />
+        <Route path="/monte-seu-copo" element={
+          <MainLayout>
+            <Customizer />
           </MainLayout>
         } />
       </Routes>

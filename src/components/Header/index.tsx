@@ -52,6 +52,11 @@ export const Header = () => {
     setMobileMenuOpen(false);
   };
 
+  const goToCustomizer = () => {
+    navigate('/monte-seu-copo');
+    setMobileMenuOpen(false);
+  };
+
   const logoSrc = theme === 'light' ? '/logo_white.webp' : '/logo_dark.webp';
 
   return (
@@ -66,6 +71,7 @@ export const Header = () => {
           <NavLink onClick={() => scrollToSection('sobre')}>Sobre</NavLink>
           <NavLink onClick={() => scrollToSection('personalize')}>Confecção</NavLink>
           <NavLink onClick={goToProducts}>Produtos</NavLink>
+          <NavLink onClick={goToCustomizer}>Monte seu copo</NavLink>
         </Nav>
         
         <RightGroup>
@@ -92,6 +98,7 @@ export const Header = () => {
         <MobileNavLink onClick={() => scrollToSection('sobre')}>Sobre</MobileNavLink>
         <MobileNavLink onClick={() => scrollToSection('personalize')}>Confecção</MobileNavLink>
         <MobileNavLink onClick={goToProducts}>Produtos</MobileNavLink>
+        <MobileNavLink onClick={goToCustomizer}>Monte seu copo</MobileNavLink>
         <MobileNavLink 
           as="a" 
           href="https://www.instagram.com/jd_colorcopo/" 
